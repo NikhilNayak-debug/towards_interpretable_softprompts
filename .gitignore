@@ -1,0 +1,7 @@
+**/.DS_Store
+.idea/
+.ipynb_checkpoints/
+models/
+rl-prompt/rl_prompt.egg-info/
+**/outputs/
+**/wandb/
