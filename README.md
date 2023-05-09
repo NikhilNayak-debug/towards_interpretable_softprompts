@@ -1,2 +1,14 @@
 # towards_interpretable_softprompts
 final project for CS 282br
+
+### BaselineSoftPromptReplication.ipynb file:
+Includes the baseline implementation, as outlined in the following paper, “The Power of Scale for Parameter-Efficient Prompt Tuning” (Lester et al. 2021)
+
+### InterpretableSoftPromptMidpoint.ipynb file:
+Includes implementation representing our midterm progress, which includes preliminary results and code for Projected Gradient Descent (PGD), Soft Prompts for the T5 Model on the BoolQ Dataset, and RLPrompt.
+
+### rl-prompt directory:
+All the code for our experiments and results using RLPrompt on two tasks, namely Few Shot Sentiment Classification and Text Style Transfer, is included in this directory.
+
+### results.txt file:
+This file contains the notable results of our experiments.
