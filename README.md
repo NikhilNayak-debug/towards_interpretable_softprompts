@@ -1,5 +1,5 @@
 # towards_interpretable_softprompts
-final project for CS 282br
+Final project for CS282BR.
 
 ### BaselineSoftPromptReplication.ipynb file:
 Includes the baseline implementation, as outlined in the following paper, “The Power of Scale for Parameter-Efficient Prompt Tuning” (Lester et al. 2021)
