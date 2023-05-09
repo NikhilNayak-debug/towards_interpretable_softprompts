@@ -1,4 +1,0 @@
-boolq gpt2-medium binary classificaiton: 0.5515337423312884
-boolq gpt2-medium tuned prompts binary classification: 
-
-sst2 gpt2-medium binary classification: 0.726
