@@ -1,14 +1,27 @@
 # Towards Interpretable Soft Prompts
 
-#### by Oam Patel, Jason Wang, Nikhil Nayak
+#### by Oam Patel, Jason Wang, Nikhil Nayak, Suraj Srinivas
 
-Final project for CS282BR.
+### Setup
 
-### BaselineSoftPromptReplication.ipynb file:
-Includes the baseline implementation, as outlined in the following paper, “The Power of Scale for Parameter-Efficient Prompt Tuning” (Lester et al. 2021)
+TODO
+```
+pip install python==3.9.9
+pip install torch==1.10.1
+pip install datasets==2.10.1
+pip install transformers==4.26.1
+pip install sentencepiece==0.1.97
+pip install scikit-learn==1.0.2
+pip install matplotlib==3.5.1
+```
 
-### InterpretableSoftPromptMidpoint.ipynb file:
-Includes implementation representing our midterm progress, which includes full results and code for Soft Prompts and Hard Prompts Made Easy (PEZ) for T5-small on the BoolQ Dataset.
+### File Structure
 
-### rl-prompt directory:
-Includes implementation representing our final progress with RLPrompt. All the code for our experiments and results using RLPrompt on two tasks, namely Few Shot Sentiment Classification and Text Style Transfer, is included in this directory. Perplexity regularized rewards were used for both the tasks and can be found in the following files - [Few-shot sentiment classification reward](rl-prompt/examples/few-shot-classification/tst_reward_with_regularization.py), [Text style transfer reward](rl-prompt/examples/text-style-transfer/tst_reward_style_transfer_with_regularization.py). Commands for running the experiments are in the respective subfolders of the two tasks in rl-prompt directory (our custom reward is already active by default).
+
+
+`models/` contains the saved models.
+
+`CS282br_Final_Project/` contains the old code from last semester. We've partitioned it aside.
+
+### Usage
+TODO
