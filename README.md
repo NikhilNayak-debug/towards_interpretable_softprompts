@@ -2,6 +2,9 @@
 
 #### by Oam Patel, Jason Wang, Nikhil Nayak, Suraj Srinivas
 
+### Paper Link
+Add the link.
+
 ### Setup
 
 TODO
